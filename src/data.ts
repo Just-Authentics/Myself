@@ -52,7 +52,13 @@ export const experience: Experience[] = [
     role: "Customer Service Specialist",
     duration: "30-Sep-2025 – Present",
     description:
-      "Delivering frontline customer support and resolving user inquiries.",
+      "Customer Service Specialist at Concentrix, delivering multi-process support across Optum HSA, United Healthcare Medicare, and ACAMS.",
+    highlights: [
+      "Optum HSA: Resolved customer queries on account transactions, investments, and technical issues.",
+      "Cleared the Internal Development Plan and trained a batch of 25 transitioned agents, achieving 100% throughput.",
+      "United Healthcare Medicare: Guided Medicare-eligible customers through insurance processes, including medical equipment, prescriptions, and plan awareness.",
+      "ACAMS: Currently resolving customer queries via email regarding membership and certifications.",
+    ],
   },
   {
     company: "JP Morgan Chase and Co.",
