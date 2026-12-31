@@ -72,7 +72,12 @@ export const experience: Experience[] = [
     role: "Advisor, Customer Relations – Operations",
     duration: "08-Dec-2022 – 18-Jan-2024",
     description:
-      "Managed customer relations and operational support workflows.",
+      "Delivered sales and customer support for Three (UK) telecom, advising customers on contract plans and devices tailored to their needs.",
+    highlights: [
+      "Sold handset contracts, tablets, and SIM-only plans across both post-service cross-sell transfers and direct inbound acquisition calls.",
+      "Tailored plan recommendations to customer usage, lifestyle, and budget to maximize fit and value.",
+      "Managed customer relations and operational support workflows throughout the sales cycle.",
+    ],
   },
 ];
 
