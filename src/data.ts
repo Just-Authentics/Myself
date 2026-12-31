@@ -20,6 +20,7 @@ export const project = {
   approach:
     "Built without hand-writing code, by directing GitHub Copilot in VS Code.",
   liveDemo: "https://pocket-nu-wheat.vercel.app/",
+  sourceCode: "https://github.com/Just-Authentics/Pocket",
   tags: [
     "Firebase Authentication",
     "Vercel",

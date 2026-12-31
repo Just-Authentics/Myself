@@ -35,12 +35,12 @@ export default function Projects() {
                 Live Demo <span aria-hidden="true">↗</span>
               </a>
               <a
-                href="#"
-                onClick={(event) => event.preventDefault()}
-                aria-label="Source Code link (URL to be added)"
+                href={project.sourceCode}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn-ghost px-3 py-1.5 text-sm"
               >
-                Source Code
+                Source Code <span aria-hidden="true">↗</span>
               </a>
             </div>
           </article>
