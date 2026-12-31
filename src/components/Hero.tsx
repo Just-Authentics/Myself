@@ -9,7 +9,7 @@ export default function Hero() {
       id="top"
       className="relative overflow-hidden border-b border-[var(--border)]"
     >
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 no-print">
         <div className="absolute -top-40 left-1/2 h-[34rem] w-[34rem] -translate-x-1/2 rounded-full bg-[var(--accent)] opacity-10 blur-3xl" />
         <div className="absolute -bottom-40 -right-24 h-[26rem] w-[26rem] rounded-full bg-[var(--accent-2)] opacity-20 blur-3xl" />
       </div>
