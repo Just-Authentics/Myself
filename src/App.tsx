@@ -131,7 +131,7 @@ const ROLES = [
     tags: ["Customer relations", "CRM"] },
 ];
 
-const PROJECTS = [
+const PROJECTS: { name: string; kind: string; body: string; href: string; cta: string; repo?: string }[] = [
   { name: "Just Authentics — 3D Storefront", kind: "Headless commerce · in build",
     body: "A custom Next.js storefront with 3D product presentation on a Shopify backbone. Full control of the experience; Shopify owns payments, orders and inventory. Cart → checkout → order proven end to end with a test order on 2 January 2027.",
     href: LINKS.store, cta: "Visit the store" },
