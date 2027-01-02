@@ -24,12 +24,20 @@ export default function ContactFooter() {
             <div>
               <p className="text-sm font-semibold">Contact</p>
               <p className="mt-1 text-sm text-[var(--muted)]">
-                Reach me via GitHub or the Just Authentics store below.
+                Reach me via LinkedIn, GitHub, or the Just Authentics store below.
               </p>
             </div>
           </div>
 
           <div className="no-print mt-6 flex flex-wrap gap-2">
+            <a
+              href={profile.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-ghost"
+            >
+              LinkedIn <span aria-hidden="true">↗</span>
+            </a>
             <a
               href={profile.github}
               target="_blank"

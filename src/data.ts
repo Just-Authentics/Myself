@@ -4,6 +4,7 @@ export const profile = {
   headline: "Fraud Operations & AI-Assisted Developer",
   city: "Virar East, Maharashtra, India",
   github: "https://github.com/Just-Authentics",
+  linkedin: "https://www.linkedin.com/in/prashant-rao-a62694227/",
   store: "https://justauthentics.com",
   about:
     "Professional with a background in fraud operations (JP Morgan Chase) and customer service (Tech Mahindra, Concentrix), and hands-on experience building a personal web project.",
@@ -38,7 +39,7 @@ export type Experience = {
 export const experience: Experience[] = [
   {
     company: "Just Authentics LLP",
-    role: "Founder / Business Operator",
+    role: "Co-Founder / Business Operator",
     duration: "01-Sep-2026 – Present",
     description:
       "Authentic designer perfume reselling business that I run.",
