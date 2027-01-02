@@ -3,10 +3,6 @@ export const profile = {
   initials: "PR",
   headline: "Fraud Operations & AI-Assisted Developer",
   city: "Virar East, Maharashtra, India",
-  fullAddress:
-    "Room 114, Sukh Shanti Niwas, Sainath Nagar, Opp. Regensea Hotel, Virar-East, Tal. Vasai, Dist. Palghar - 401305",
-  phone: "+91 9975690811",
-  email: "pjrpvt@gmail.com",
   github: "https://github.com/Just-Authentics",
   store: "https://justauthentics.com",
   about:

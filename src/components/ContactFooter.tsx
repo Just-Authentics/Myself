@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { details, profile } from "../data";
-import CopyButton from "./CopyButton";
 
 export default function ContactFooter() {
   const [showFormal, setShowFormal] = useState(false);
@@ -19,26 +18,14 @@ export default function ContactFooter() {
 
           <div className="mt-6 grid gap-4 sm:grid-cols-3">
             <div>
-              <p className="text-sm font-semibold">Email</p>
-              <p className="mt-1 break-all text-sm text-[var(--muted)]">
-                {profile.email}
-              </p>
-              <div className="no-print mt-2">
-                <CopyButton text={profile.email} label="email" />
-              </div>
-            </div>
-            <div>
-              <p className="text-sm font-semibold">Phone</p>
-              <p className="mt-1 text-sm text-[var(--muted)]">
-                {profile.phone}
-              </p>
-              <div className="no-print mt-2">
-                <CopyButton text={profile.phone} label="phone" />
-              </div>
-            </div>
-            <div>
               <p className="text-sm font-semibold">Location</p>
               <p className="mt-1 text-sm text-[var(--muted)]">{profile.city}</p>
+            </div>
+            <div>
+              <p className="text-sm font-semibold">Contact</p>
+              <p className="mt-1 text-sm text-[var(--muted)]">
+                Reach me via GitHub or the Just Authentics store below.
+              </p>
             </div>
           </div>
 
@@ -98,10 +85,6 @@ export default function ContactFooter() {
               data-formal
               className={`formal-details mt-4 ${showFormal ? "" : "hidden"}`}
             >
-              <p className="text-sm">
-                <span className="font-semibold">Full address:</span>{" "}
-                {profile.fullAddress}
-              </p>
               <p className="mt-4 text-sm italic">{details.declaration}</p>
               <p className="mt-2 text-sm">
                 — {profile.name}, Virar East ({details.declarationDate})
